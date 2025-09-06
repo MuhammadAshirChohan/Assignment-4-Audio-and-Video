@@ -1,0 +1,196 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Wonderful Media Webpage</title>
+  <meta name="description" content="A delightful, modern single-file webpage featuring videos, audios, and flashy CSS animations—no JavaScript required." />
+
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header>
+    <div class="container nav">
+      <a class="brand" href="#top" aria-label="Go to top">✨ MediaMagic</a>
+      <nav class="links" aria-label="Primary">
+        <a href="#video">Videos</a>
+        <a href="#audio">Audios</a>
+        <a href="#about">About</a>
+      </nav>
+    </div>
+  </header>
+
+  <main id="top" class="container">
+    <!-- Hero -->
+    <section class="hero">
+      <div>
+        <span class="badge" aria-hidden="true"><span class="dot"></span> Live Showcase</span>
+        <h1 class="title">A Wonderful Webpage with <span style="color: var(--brand-dark)">Flashy</span> Effects, Videos & Audios</h1>
+        <p class="subtitle">Built with HTML5 & CSS only—no JavaScript. Enjoy a modern, responsive design with animated glows (our tasteful, accessible take on old-school "Flash" flair), video galleries, and an audio lounge.</p>
+        <div class="cta">
+          <a class="btn primary" href="#video">Watch Videos</a>
+          <a class="btn ghost" href="#audio">Play Audios</a>
+        </div>
+      </div>
+
+      <div class="flash-card" aria-hidden="true">
+        <div class="flash-inner">
+          <video autoplay muted loop playsinline style="border-radius: 12px; width: 100%; height: auto;">
+            <source src="https://www.w3schools.com/html/mov_bbb.mp4" type="video/mp4" />
+            <source src="https://www.w3schools.com/html/mov_bbb.ogg" type="video/ogg" />
+          </video>
+        </div>
+      </div>
+    </section>
+
+    <!-- Featured Video -->
+    <section id="video" aria-labelledby="video-title">
+      <h2 id="video-title" class="section-title">Featured Video</h2>
+      <p class="section-subtitle">HTML5 video with multiple sources and a poster image. Autoplay is muted by default for better UX.</p>
+
+      <div class="grid cols-2">
+        <article class="card">
+          <video controls preload="metadata" poster="https://images.unsplash.com/photo-1522199755839-a2bacb67c546?q=80&w=1200&auto=format&fit=crop">
+            <source src="https://www.w3schools.com/html/mov_bbb.mp4" type="video/mp4" />
+            <source src="https://www.w3schools.com/html/mov_bbb.ogg" type="video/ogg" />
+            Sorry, your browser doesn't support embedded videos.
+          </video>
+          <div class="content">
+            <div class="kicker">Showcase</div>
+            <h3 class="title-sm">Big Buck Bunny (Sample)</h3>
+            <p class="muted">Demonstrates native controls, subtitles-ready markup, and graceful fallback text.</p>
+          </div>
+        </article>
+
+        <article class="card">
+          <div class="content">
+            <div class="kicker">How-To</div>
+            <h3 class="title-sm">Embed a YouTube Video (Iframe)</h3>
+            <p class="muted">Sometimes you want hosted streaming. Here's a clean, responsive iframe embed.</p>
+          </div>
+          <div style="aspect-ratio: 16/9;">
+            <iframe
+              width="560" height="315"
+              src="https://www.youtube.com/embed/kOkQ4T5WO9E?rel=0"
+              title="YouTube video player"
+              frameborder="0"
+              allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
+              referrerpolicy="strict-origin-when-cross-origin"
+              allowfullscreen
+              style="width:100%; height:100%; border:0; display:block;">
+            </iframe>
+          </div>
+        </article>
+      </div>
+
+      <!-- Video Grid -->
+      <div class="grid cols-3" style="margin-top: 18px;">
+        <article class="card">
+          <video controls preload="metadata">
+            <source src="https://interactive-examples.mdn.mozilla.net/media/cc0-videos/flower.mp4" type="video/mp4" />
+          </video>
+          <div class="content">
+            <div class="kicker">Nature</div>
+            <h3 class="title-sm">Flower Close-Up</h3>
+            <p class="muted">Short, looping clip ideal for quick demos.</p>
+          </div>
+        </article>
+        <article class="card">
+          <video controls preload="metadata">
+            <source src="https://filesamples.com/samples/video/mp4/sample_1280x720.mp4" type="video/mp4" />
+          </video>
+          <div class="content">
+            <div class="kicker">City</div>
+            <h3 class="title-sm">Urban Time-lapse</h3>
+            <p class="muted">Example MP4 file from a public sample source.</p>
+          </div>
+        </article>
+        <article class="card">
+          <video controls preload="metadata">
+            <source src="https://filesamples.com/samples/video/ogv/sample_960x400.ogv" type="video/ogg" />
+          </video>
+          <div class="content">
+            <div class="kicker">Compatibility</div>
+            <h3 class="title-sm">Ogg Theora Sample</h3>
+            <p class="muted">Shows non‑MP4 format support for broader compatibility.</p>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <!-- Audio Section -->
+    <section id="audio" aria-labelledby="audio-title">
+      <h2 id="audio-title" class="section-title">Audio Lounge</h2>
+      <p class="section-subtitle">Native HTML5 audio players with multiple formats and descriptive labels. Try playing a few!</p>
+
+      <div class="grid cols-3">
+        <article class="card">
+          <div class="content">
+            <div class="kicker">Podcast</div>
+            <h3 class="title-sm">Sample Talk – MP3</h3>
+            <p class="muted">Standard MP3 stream. Click play to listen.</p>
+          </div>
+          <audio controls preload="metadata" style="width: 100%; display: block;">
+            <source src="https://www.w3schools.com/html/horse.mp3" type="audio/mpeg" />
+            <source src="https://www.w3schools.com/html/horse.ogg" type="audio/ogg" />
+            Your browser does not support the audio element.
+          </audio>
+        </article>
+
+        <article class="card">
+          <div class="content">
+            <div class="kicker">Music</div>
+            <h3 class="title-sm">Acoustic Clip – OGG</h3>
+            <p class="muted">Alternative format for greater compatibility.</p>
+          </div>
+          <audio controls preload="metadata" style="width: 100%; display: block;">
+            <source src="https://www2.cs.uic.edu/~i101/SoundFiles/StarWars60.wav" type="audio/wav" />
+          </audio>
+        </article>
+
+        <article class="card">
+          <div class="content">
+            <div class="kicker">Loop</div>
+            <h3 class="title-sm">Ambient Loop (Autoplay Muted)</h3>
+            <p class="muted">Demonstrates autoplay policy—muted + loop for subtle ambience.</p>
+          </div>
+          <audio autoplay muted loop preload="none" style="width: 100%; display: block;">
+            <source src="https://cdn.pixabay.com/download/audio/2021/09/16/audio_2f2d2b1b05.mp3?filename=calm-gentle-motivational-ambient-11057.mp3" type="audio/mpeg" />
+          </audio>
+        </article>
+      </div>
+    </section>
+
+    <!-- About / Notes -->
+    <section id="about" aria-labelledby="about-title">
+      <h2 id="about-title" class="section-title">About This Demo</h2>
+      <div class="grid cols-2">
+        <article class="card">
+          <div class="content">
+            <div class="kicker">Modern Web</div>
+            <h3 class="title-sm">No Adobe Flash Required</h3>
+            <p class="muted">Adobe Flash was officially discontinued and blocked by major browsers in 2021. This page uses modern, standards‑based HTML5 <code>&lt;video&gt;</code> and <code>&lt;audio&gt;</code> elements. The glowing “flashy” animations are pure CSS for performance and accessibility.</p>
+          </div>
+        </article>
+
+        <article class="card">
+          <div class="content">
+            <div class="kicker">Tips</div>
+            <h3 class="title-sm">Swap Your Own Media</h3>
+            <p class="muted">Replace the <code>src</code> URLs with your own MP4/OGG (video) and MP3/OGG/WAV (audio). Provide multiple sources for better browser support, and include a <code>poster</code> on videos for a polished loading state.</p>
+          </div>
+        </article>
+      </div>
+    </section>
+  </main>
+
+  <footer class="container">
+    <p>© <span id="year"></span> MediaMagic. Built with semantic HTML & CSS. ✨</p>
+  </footer>
+
+  <script>
+    // Tiny progressive enhancement: update year without requiring JavaScript for core functionality
+    document.getElementById('year').textContent = new Date().getFullYear();
+  </script>
+</body>
+</html>
